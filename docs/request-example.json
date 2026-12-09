@@ -1,0 +1,13 @@
+{
+  "audit_key": "00000000000000000000000000000001",
+  "challenge_reason": "",
+  "claim": "US real median household income increased by 4.0% from 2022 to 2023.",
+  "claimed_bps": 400,
+  "decimals": 1,
+  "kind": "GROWTH",
+  "metric": "Real median household income, both years expressed in 2023 inflation-adjusted US dollars",
+  "parent_id": "",
+  "period": "2022 to 2023",
+  "population": "United States households",
+  "source_url": "https://www.census.gov/library/publications/2024/demo/p60-282.html"
+}

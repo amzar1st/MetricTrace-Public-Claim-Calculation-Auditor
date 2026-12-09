@@ -1,0 +1,41 @@
+{
+  "calculation": {
+    "calculated_bps": 396,
+    "claimed_bps": 400,
+    "denominator": "77540000000",
+    "matches": true,
+    "numerator_bps": "30700000000000",
+    "tolerance_bps": "10/2"
+  },
+  "created_at": "2026-12-09T04:05:03.059069Z",
+  "evidence": {
+    "a": "80,610",
+    "b": "77,540",
+    "definition_match": true,
+    "definition_quote": "To adjust for changes in the cost of living over time, historical income and earnings estimates in this report are expressed in real or 2023 dollars.",
+    "evidence_complete": true,
+    "quote_a": "Real median household income was $80,610 in 2023, a 4.0 percent increase from the 2022 estimate of $77,540 (Figure 1 and Table A-1).",
+    "quote_b": "Real median household income was $80,610 in 2023, a 4.0 percent increase from the 2022 estimate of $77,540 (Figure 1 and Table A-1).",
+    "rationale": "The report explicitly provides the 2023 real median household income value ($80,610) and the 2022 baseline estimate ($77,540), matching the claimed 4.0% increase for U.S. households."
+  },
+  "id": "1",
+  "outcome": "SUPPORTED",
+  "request": {
+    "audit_key": "00000000000000000000000000000001",
+    "challenge_reason": "",
+    "claim": "US real median household income increased by 4.0% from 2022 to 2023.",
+    "claimed_bps": 400,
+    "decimals": 1,
+    "kind": "GROWTH",
+    "metric": "Real median household income, both years expressed in 2023 inflation-adjusted US dollars",
+    "parent_id": "",
+    "period": "2022 to 2023",
+    "population": "United States households",
+    "source_url": "https://www.census.gov/library/publications/2024/demo/p60-282.html"
+  },
+  "source_characters": 7697,
+  "source_limit": 40000,
+  "source_sha256": "e048ba0c352a5de3a17373bca7fd128b6762089ae8d5807cbd6571b81f3559b4",
+  "submitter": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+  "version": "1.0.0"
+}

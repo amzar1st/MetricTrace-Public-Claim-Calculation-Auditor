@@ -1,0 +1,11 @@
+import {createClient} from 'genlayer-js';
+import {studionet} from 'genlayer-js/chains';
+import {readFileSync} from 'node:fs';
+import {auditTransactionSucceeded} from '../src/core.js';
+const config=JSON.parse(readFileSync('public/deployment.json','utf8'));
+const client=createClient({chain:studionet});
+const hash=process.argv[2];
+if(!/^0x[0-9a-fA-F]{64}$/.test(hash||''))throw Error('Usage: node scripts/verify.mjs <transaction-hash>');
+const tx=await client.getTransaction({hash});
+console.log(JSON.stringify({hash,status:tx.statusName,execution:tx.txExecutionResultName,consensus:tx.result_name||tx.resultName,lifecycle:tx.lifecycle,acceptedExecution:auditTransactionSucceeded(tx),target:tx.to_address},null,2));
+console.log('currentContractRecords',await client.readContract({address:config.contractAddress,functionName:'get_count',args:[]}));

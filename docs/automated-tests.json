@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-12-09T10:08:32.653Z",
+  "contract": {
+    "command": "GENVM_VERSION=v0.6.0-rc19 .venv/bin/pytest -q tests/test_contract.py",
+    "passed": 22,
+    "failed": 0,
+    "mode": "direct; web and LLM mocked"
+  },
+  "frontend": {
+    "command": "npm test",
+    "passed": 7,
+    "failed": 0
+  },
+  "build": {
+    "command": "npm run build",
+    "passed": true
+  },
+  "scope": "Direct tests exercise actual Python contract code and storage; live consensus evidence is separate."
+}
