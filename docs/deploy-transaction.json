@@ -1,22 +1,27 @@
 {
-  "hash": "0x96a23928d6e45886c8e4aa07e20609849006d33c23a17a137f73683b03607da1",
-  "from_address": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
-  "to_address": "0x292fffc7E4880f272D95Dba184D0BfE00021ddC6",
-  "statusName": "FINALIZED",
-  "txExecutionResultName": "FINISHED_WITH_RETURN",
-  "created_at": "2026-12-09T04:04:12.596819+00:00",
-  "leader_only": false,
-  "execution_mode": "NORMAL",
-  "num_of_initial_validators": 5,
+  "hash": "0xdd1350a74d9e06d1ad562d0ae8e41ad33f3092a74120679239130f478f8e3bc4",
+  "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+  "to": "0x109Bae651bFC187213ACF048a6024e81AB286764",
+  "status": "FINALIZED",
+  "execution": "FINISHED_WITH_RETURN",
   "result": 1,
+  "resultName": "MAJORITY_AGREE",
+  "lifecycle": {
+    "state": "finalized",
+    "outcome": "accepted"
+  },
+  "acceptedExecution": true,
+  "createdAt": "2026-12-09T10:07:48.519238+00:00",
+  "leaderOnly": false,
+  "validators": 5,
   "fees": {
-    "deposit": "94706700002588",
+    "deposit": "94721700002588",
     "userValue": "0",
     "distribution": {
       "leaderTimeunitsAllocation": "100",
       "validatorTimeunitsAllocation": "200",
       "appealRounds": "0",
-      "executionBudgetPerRound": "94706700000000",
+      "executionBudgetPerRound": "94721700000000",
       "totalMessageFees": "0",
       "rotations": [
         "0"
@@ -31,18 +36,18 @@
       "receiptGasPrice": "250000000"
     },
     "consumed": {
-      "executionConsumed": "78698250000000",
-      "storageFeeUsed": "70250000000",
+      "executionConsumed": "78710750000000",
+      "storageFeeUsed": "82750000000",
       "messageFeesConsumed": "0",
       "messageFeesBudgetTotal": "0",
       "leaderTimeunitsUsed": "1",
-      "validatorTimeunitsUsed": "4",
+      "validatorTimeunitsUsed": "3",
       "perRound": [
         {
           "round": 0,
           "consensusRound": "Accepted",
           "leaderTimeunits": "1",
-          "validatorTimeunits": "4",
+          "validatorTimeunits": "3",
           "maxValidatorTimeunits": "1"
         }
       ]

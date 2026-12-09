@@ -6,7 +6,7 @@ MetricTrace checks whether a headline percentage or growth claim follows from it
 
 - Network: **GenLayer Studionet**, chain **61999**
 - Contract: [`0x109Bae651bFC187213ACF048a6024e81AB286764`](https://explorer-studio.genlayer.com/address/0x109Bae651bFC187213ACF048a6024e81AB286764)
-- [Deployment transaction](https://explorer-studio.genlayer.com/transactions/0xdd1350a74d9e06d1ad562d0ae8e41ad33f3092a74120679239130f478f8e3bc4)
+- [Deployment transaction](https://explorer-studio.genlayer.com/tx/0xdd1350a74d9e06d1ad562d0ae8e41ad33f3092a74120679239130f478f8e3bc4)
 - Release **1.1.0** deployment was verified finalized with majority agreement and `FINISHED_WITH_RETURN`, and its source matches byte for byte.
 - The earlier 1.0.0 source and audit history remain available in the legacy evidence files.
 - Website: https://metrictrace.wirymink515.chatgpt.site
@@ -84,3 +84,7 @@ CI builds the frontend, runs JS lifecycle/validation tests and Python contract t
 Immutable full-report snapshots; broader source adapters; table-aware provenance; measured production fee profiles; explicit semantic validator rules per dataset; protocol appeal UX; archived evidence bundles; migration to a persistent public GenLayer testnet once its qualified node endpoint is available.
 
 MIT licensed. See [LICENSE](LICENSE).
+
+## Review evidence
+
+GitHub CI passed on implementation commit `86780d91f20c2c73d1cd130f63301470b67e866c`. The public website and source are complete for a Studionet MVP. See [submission details](docs/SUBMISSION.md), [verified live results and limitations](docs/VERIFICATION.md), and [the 512px submission logo](public/metrictrace-logo-512.png). Current accepted records demonstrate support, a definition conflict, and missing evidence; the current arithmetic-mismatch consensus attempt was undetermined.

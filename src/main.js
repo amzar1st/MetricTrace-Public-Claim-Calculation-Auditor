@@ -25,7 +25,7 @@ for(const n of document.querySelectorAll('.nav'))n.onclick=()=>view(n.dataset.vi
 function fill(obj){for(const [k,v] of Object.entries(obj)){const field=$('#audit-form').elements[k];if(field)field.value=v;}}
 $('#example').onclick=()=>{fill(example);notice('Census example loaded. The contract will fetch and audit the live report.');};
 function setBusy(flag){busy=flag;$('#submit').disabled=flag||!config?.verified;$('#account').disabled=flag;}
-function transactionLink(hash){const link=el('a','Inspect transaction');link.href='https://explorer-studio.genlayer.com/transactions/'+hash;link.target='_blank';link.rel='noopener';$('#tx-link').replaceChildren(link);}
+function transactionLink(hash){const link=el('a','Inspect transaction');link.href='https://explorer-studio.genlayer.com/tx/'+hash;link.target='_blank';link.rel='noopener';$('#tx-link').replaceChildren(link);}
 async function connect(){
   if(account){notice('Disposable test account is active for this browser tab.');return;}
   $('#account').disabled=true;

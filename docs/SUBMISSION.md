@@ -16,9 +16,13 @@
 
 **Contract evidence:** https://explorer-studio.genlayer.com/address/0x109Bae651bFC187213ACF048a6024e81AB286764
 
-**Deployment:** https://explorer-studio.genlayer.com/transactions/0xdd1350a74d9e06d1ad562d0ae8e41ad33f3092a74120679239130f478f8e3bc4
+**Deployment:** https://explorer-studio.genlayer.com/tx/0xdd1350a74d9e06d1ad562d0ae8e41ad33f3092a74120679239130f478f8e3bc4
 
-**Live audit:** See `live-evidence.json` for current-release transactions and record URLs.
+**Live audit:** https://explorer-studio.genlayer.com/tx/0xa4e211d025f8d62b806bd3b6c3c7d290a7b91ba44a3195fd8ecf014949bc902b
+
+**Definition-mismatch demo:** https://metrictrace.wirymink515.chatgpt.site/#record=2
+
+**Insufficient-evidence demo:** https://metrictrace.wirymink515.chatgpt.site/#record=3
 
 **Demo steps:** Load Census example; prepare Studio transaction; paste request_json into audit and send with the built-in account; track the hash in the app; inspect exact numbers and quotations; challenge record 1; compare linked records. For a quick read-only review, open record 1.
 
@@ -33,3 +37,9 @@
 - https://docs.genlayer.com/api-references/genlayer-test
 
 This draft has not been submitted to Project Explorer. No award, eligibility or points are guaranteed.
+
+**Validation:** 22 contract tests and 7 frontend tests passed; GitHub CI passed. See VERIFICATION.md for the distinction between accepted records and consensus-disagreement attempts.
+
+**Verified linked challenge:** https://explorer-studio.genlayer.com/tx/0x5fe28d1f1c54561547213da26ff3bc8315f2284c37273dc413eae2e20ff2ced1
+
+**Challenge record:** https://metrictrace.wirymink515.chatgpt.site/#record=4

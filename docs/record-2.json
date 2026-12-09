@@ -1,33 +1,26 @@
 {
-  "calculation": {
-    "calculated_bps": 396,
-    "claimed_bps": 1000,
-    "denominator": "77540000000",
-    "matches": false,
-    "numerator_bps": "30700000000000",
-    "tolerance_bps": "10/2"
-  },
-  "created_at": "2026-12-09T10:00:38.138681Z",
+  "calculation": {},
+  "created_at": "2026-12-09T10:11:25.661539Z",
   "evidence": {
-    "a": "80,610",
-    "b": "77,540",
-    "definition_match": true,
-    "definition_quote": "To adjust for changes in the cost of living over time, historical income and earnings estimates in this report are expressed in real or 2023 dollars.",
-    "evidence_complete": true,
-    "quote_a": "Real median household income was $80,610 in 2023, a 4.0 percent increase from the 2022 estimate of $77,540 (Figure 1 and Table A-1).",
-    "quote_b": "Real median household income was $80,610 in 2023, a 4.0 percent increase from the 2022 estimate of $77,540 (Figure 1 and Table A-1).",
-    "rationale": "Report directly states matching real median household income values in 2023 dollars for US households 2022-2023. Period, population, metric, and units align with claim. Claimed 10% growth unsupported by these figures."
+    "a": "",
+    "b": "",
+    "definition_match": false,
+    "definition_quote": "Real median household income was $80,610 in 2023, a 4.0 percent increase from the 2022 estimate of $77,540 (Figure 1 and Table A-1).",
+    "evidence_complete": false,
+    "quote_a": "",
+    "quote_b": "",
+    "rationale": "The report explicitly identifies the $80,610 statistic as median household income, conflicting with the claimed mean (arithmetic average). The reported period, household population, and inflation-adjusted 2023-dollar basis otherwise align with the request, but the metric definition does not. Operands and operand quotes are empty because a documented definition conflict exists."
   },
   "id": "2",
-  "outcome": "CALCULATION_MISMATCH",
+  "outcome": "DEFINITION_MISMATCH",
   "request": {
-    "audit_key": "00000000000000000000000000000003",
+    "audit_key": "11000000000000000000000000000003",
     "challenge_reason": "",
-    "claim": "US real median household income increased by 10.0% from 2022 to 2023.",
-    "claimed_bps": 1000,
+    "claim": "The cited report defines its $80,610 statistic as the mean (arithmetic average) US household income in 2023, with 4.0% growth from 2022.",
+    "claimed_bps": 400,
     "decimals": 1,
     "kind": "GROWTH",
-    "metric": "Real median household income, both years expressed in 2023 inflation-adjusted US dollars",
+    "metric": "The report’s $80,610 household income statistic is the mean (arithmetic average), not the median; inflation-adjusted 2023 US dollars",
     "parent_id": "",
     "period": "2022 to 2023",
     "population": "United States households",
@@ -37,5 +30,5 @@
   "source_limit": 40000,
   "source_sha256": "e048ba0c352a5de3a17373bca7fd128b6762089ae8d5807cbd6571b81f3559b4",
   "submitter": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

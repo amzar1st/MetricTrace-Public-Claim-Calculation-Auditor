@@ -1,6 +1,6 @@
 {
   "calculation": {},
-  "created_at": "2026-12-09T10:02:09.430496Z",
+  "created_at": "2026-12-09T15:38:48.950347Z",
   "evidence": {
     "a": "",
     "b": "",
@@ -9,19 +9,19 @@
     "evidence_complete": false,
     "quote_a": "",
     "quote_b": "",
-    "rationale": "The report is only the example.com placeholder notice about documentation use, repeated in several languages. It has no household income figures for 2022 or 2023, so no operands or quotes can be extracted. The period, population, metric definition, units and denominator cannot be checked against the claim. No documented definition conflicts with the claim, so definition_match stays true and the evidence is incomplete."
+    "rationale": "The provided report contains only multilingual boilerplate text and no numeric values, tables, or definitions related to US real median household income for 2022 or 2023. Consequently, there is no evidence to extract the final or baseline values, nor any documented definition of the metric, period, population, or units. Without such evidence, the claim cannot be evaluated, resulting in incomplete evidence but no documented definition conflict."
   },
   "id": "4",
   "outcome": "INSUFFICIENT_EVIDENCE",
   "request": {
-    "audit_key": "00000000000000000000000000000004",
-    "challenge_reason": "",
+    "audit_key": "a9e6fe09e7d0376d81a03a1c479f24e7",
+    "challenge_reason": "Check whether this alternative cited source provides any evidence capable of challenging the original calculation.",
     "claim": "US real median household income increased by 4.0% from 2022 to 2023.",
     "claimed_bps": 400,
     "decimals": 1,
     "kind": "GROWTH",
     "metric": "Real median household income, both years expressed in 2023 inflation-adjusted US dollars",
-    "parent_id": "",
+    "parent_id": "1",
     "period": "2022 to 2023",
     "population": "United States households",
     "source_url": "https://example.com/"
@@ -29,6 +29,6 @@
   "source_characters": 917,
   "source_limit": 40000,
   "source_sha256": "aa8c4320fabb468930b605f5f365b1beaf2ac42b081eed50083e26d26cb3c159",
-  "submitter": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
-  "version": "1.0.0"
+  "submitter": "0x57B9f8aF5A93Bb5b67B65ba9b17D9f3FB9C5FcF6",
+  "version": "1.1.0"
 }

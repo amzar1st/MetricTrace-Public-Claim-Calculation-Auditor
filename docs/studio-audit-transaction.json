@@ -1,22 +1,27 @@
 {
-  "hash": "0x35321559609e8fe75ef6f425f98db7f7b5009fbab4d2cdbef06d585e06a82c43",
-  "from_address": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
-  "to_address": "0x292fffc7E4880f272D95Dba184D0BfE00021ddC6",
-  "statusName": "FINALIZED",
-  "txExecutionResultName": "FINISHED_WITH_RETURN",
-  "created_at": "2026-12-09T04:05:03.059069+00:00",
-  "leader_only": false,
-  "execution_mode": "NORMAL",
-  "num_of_initial_validators": 5,
+  "hash": "0xa4e211d025f8d62b806bd3b6c3c7d290a7b91ba44a3195fd8ecf014949bc902b",
+  "from": "0xd410A16A05022918E5F8FBC0f4aCBA41AD86F00C",
+  "to": "0x109Bae651bFC187213ACF048a6024e81AB286764",
+  "status": "FINALIZED",
+  "execution": "FINISHED_WITH_RETURN",
   "result": 1,
+  "resultName": "MAJORITY_AGREE",
+  "lifecycle": {
+    "state": "finalized",
+    "outcome": "accepted"
+  },
+  "acceptedExecution": true,
+  "createdAt": "2026-12-09T10:10:22.296396+00:00",
+  "leaderOnly": false,
+  "validators": 5,
   "fees": {
-    "deposit": "137045700002588",
+    "deposit": "135391200002588",
     "userValue": "0",
     "distribution": {
       "leaderTimeunitsAllocation": "100",
       "validatorTimeunitsAllocation": "200",
       "appealRounds": "0",
-      "executionBudgetPerRound": "137045700000000",
+      "executionBudgetPerRound": "135391200000000",
       "totalMessageFees": "0",
       "rotations": [
         "0"
@@ -31,19 +36,19 @@
       "receiptGasPrice": "250000000"
     },
     "consumed": {
-      "executionConsumed": "113271250000000",
-      "storageFeeUsed": "15250000000",
+      "executionConsumed": "113660000000000",
+      "storageFeeUsed": "16000000000",
       "messageFeesConsumed": "0",
       "messageFeesBudgetTotal": "0",
-      "leaderTimeunitsUsed": "4",
-      "validatorTimeunitsUsed": "25",
+      "leaderTimeunitsUsed": "8",
+      "validatorTimeunitsUsed": "43",
       "perRound": [
         {
           "round": 0,
           "consensusRound": "Accepted",
-          "leaderTimeunits": "4",
-          "validatorTimeunits": "25",
-          "maxValidatorTimeunits": "11"
+          "leaderTimeunits": "8",
+          "validatorTimeunits": "43",
+          "maxValidatorTimeunits": "18"
         }
       ]
     }
